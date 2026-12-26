@@ -2,127 +2,255 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="وب‌سایت رسمی حسین رنجبر، کارآفرین و بنیان‌گذار RAVINA.">
-  <meta name="author" content="Hossein Ranjbar">
-  <meta name="theme-color" content="#10091d">
-  <title>حسین رنجبر | Hossein Ranjbar</title>
-  <style>
-    *{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{font-family:Tahoma,Arial,sans-serif;background:#10091d;color:#f8f5ff;line-height:1.9}
-    a{color:inherit;text-decoration:none}
-    .container{width:min(1100px,90%);margin:auto}
-    header{padding:22px 0;border-bottom:1px solid #ffffff18}
-    nav{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-    .logo{font-size:23px;font-weight:bold;color:#c69aff;letter-spacing:1px}
-    .links{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;color:#d4c6e8}
-    .links a:hover{color:#c69aff}
-    .hero{min-height:570px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:45px;padding:65px 0}
-    .photo{width:100%;max-width:390px;aspect-ratio:4/5;object-fit:cover;border-radius:25px;border:1px solid #8e5bd766;box-shadow:0 20px 70px #0008}
-    .photo-placeholder{width:100%;max-width:390px;aspect-ratio:4/5;border-radius:25px;background:linear-gradient(145deg,#392253,#171024);display:grid;place-items:center;color:#c69aff;font-size:70px;border:1px solid #8e5bd766}
-    .eyebrow{color:#bc8cff;font-size:14px;margin-bottom:12px}
-    h1{font-size:clamp(34px,5vw,55px);line-height:1.4;margin-bottom:12px}
-    h1 span{color:#c69aff}
-    .subtitle{font-size:18px;color:#d3c4e7;margin-bottom:20px}
-    .intro{color:#bcb0cb;max-width:550px}
-    .button{display:inline-block;margin-top:25px;padding:11px 23px;border-radius:30px;background:#9255d5;color:white;font-weight:bold}
-    section{padding:65px 0;border-top:1px solid #ffffff12}
-    .section-title{font-size:28px;margin-bottom:22px;color:#d7b8ff}
-    .about{color:#c7bbd5;max-width:800px}
-    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-    .card{padding:24px;border:1px solid #ffffff18;background:#1a1228;border-radius:18px}
-    .card h3{color:#d7b8ff;margin-bottom:8px}
-    .card p{color:#bdb1ca;font-size:14px}
-    .contact a{color:#c69aff}
-    footer{text-align:center;padding:30px;color:#9e91ae;font-size:13px}
-    .language{border:1px solid #76509b;background:#21152f;color:#eee;padding:8px 13px;border-radius:20px;cursor:pointer}
-    @media(max-width:700px){
-      .hero{grid-template-columns:1fr;text-align:center;padding:45px 0}
-      .photo,.photo-placeholder{margin:auto;max-width:290px}
-      .intro{margin:auto}
-      .links{gap:12px}
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="وب‌سایت رسمی حسین رنجبر؛ ارائه خدمات طراحی وب‌سایت، فروشگاه اینترنتی و ترجمه متون.">
+<meta name="theme-color" content="#171326">
+<title>حسین رنجبر | طراحی وب‌سایت و خدمات دیجیتال</title>
+<style>
+:root{
+ --bg:#f7f5fc;--surface:#fff;--text:#211b30;--muted:#716b7c;
+ --accent:#7541c8;--accent2:#a477ee;--border:#e9e3f2;
+}
+body.dark{
+ --bg:#11101a;--surface:#1d1929;--text:#f7f2ff;--muted:#b9afc8;
+ --accent:#b38aff;--accent2:#8050c8;--border:#352c46;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+font-family:Tahoma,Arial,sans-serif;line-height:1.9;transition:.25s}
+a{color:inherit;text-decoration:none}
+button,input,textarea,select{font:inherit}
+.container{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:var(--surface);
+border-bottom:1px solid var(--border)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:21px;font-weight:900;color:var(--accent);letter-spacing:1px}
+.links{display:flex;align-items:center;gap:22px;font-size:14px}
+.links a:hover{color:var(--accent)}
+.actions{display:flex;gap:8px}
+.small-btn{border:1px solid var(--border);background:var(--bg);color:var(--text);
+padding:8px 12px;border-radius:12px;cursor:pointer}
+.hero{padding:90px 0 75px;text-align:center;
+background:radial-gradient(ellipse at 50% 0%,rgba(145,91,220,.17),transparent 65%)}
+.eyebrow{color:var(--accent);font-weight:bold}
+h1{font-size:clamp(35px,6vw,62px);line-height:1.4;margin:12px 0}
+.hero p{max-width:680px;margin:15px auto;color:var(--muted);font-size:17px}
+.primary,.secondary{display:inline-block;padding:12px 23px;border-radius:13px;
+font-weight:bold;margin:10px 5px;cursor:pointer}
+.primary{background:var(--accent);color:white;border:1px solid var(--accent)}
+.secondary{border:1px solid var(--border);background:var(--surface)}
+section{padding:65px 0}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{font-size:30px;margin:0 0 8px}
+.section-title p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--border);
+border-radius:20px;padding:25px;transition:.2s}
+.card:hover{transform:translateY(-5px);border-color:var(--accent2)}
+.card .symbol{font-size:30px}
+.card h3{margin:8px 0}
+.card p{color:var(--muted);font-size:14px}
+.about{max-width:800px;margin:auto;text-align:center}
+.about p{color:var(--muted)}
+.tags{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tag{background:var(--surface);border:1px solid var(--border);
+border-radius:30px;padding:7px 15px;font-size:13px}
+.contact-wrap{max-width:700px;margin:auto}
+form{display:grid;gap:14px}
+input,textarea,select{width:100%;padding:13px;border:1px solid var(--border);
+background:var(--surface);color:var(--text);border-radius:12px;outline:none}
+input:focus,textarea:focus,select:focus{border-color:var(--accent)}
+textarea{min-height:130px;resize:vertical}
+footer{padding:25px 0;border-top:1px solid var(--border);
+text-align:center;color:var(--muted);font-size:13px}
+.notice{color:var(--muted);font-size:12px}
+[dir="ltr"] .links{direction:ltr}
+@media(max-width:750px){
+ .links{display:none}.grid{grid-template-columns:1fr}
+ .hero{padding:65px 0 50px}
+ section{padding:48px 0}
+}
+</style>
 </head>
 <body>
 <header>
-  <div class="container">
-    <nav>
-      <a class="logo" href="#">HOSSEIN RANJBAR</a>
-      <div class="links">
-        <a href="#about" data-fa="درباره من" data-en="About">درباره من</a>
-        <a href="#projects" data-fa="پروژه‌ها" data-en="Projects">پروژه‌ها</a>
-        <a href="#contact" data-fa="ارتباط" data-en="Contact">ارتباط</a>
-      </div>
-      <button class="language" id="lang">English</button>
-    </nav>
+ <div class="container nav">
+  <a class="logo" href="#home">HOSSEIN RANJBAR</a>
+  <nav class="links">
+   <a href="#home" data-fa="خانه" data-en="Home">خانه</a>
+   <a href="#about" data-fa="درباره من" data-en="About">درباره من</a>
+   <a href="#services" data-fa="خدمات" data-en="Services">خدمات</a>
+   <a href="#portfolio" data-fa="نمونه‌کارها" data-en="Portfolio">نمونه‌کارها</a>
+   <a href="#contact" data-fa="تماس و سفارش" data-en="Contact">تماس و سفارش</a>
+  </nav>
+  <div class="actions">
+   <button class="small-btn" id="lang">EN</button>
+   <button class="small-btn" id="theme" aria-label="تغییر حالت نمایش">☾</button>
   </div>
+ </div>
 </header>
 
 <main>
-  <div class="container hero">
-    <div>
-      <p class="eyebrow" data-fa="وب‌سایت رسمی شخصی" data-en="OFFICIAL PERSONAL WEBSITE">وب‌سایت رسمی شخصی</p>
-      <h1 data-fa="حسین <span>رنجبر</span>" data-en="Hossein <span>Ranjbar</span>">حسین <span>رنجبر</span></h1>
-      <p class="subtitle" data-fa="کارآفرین و بنیان‌گذار RAVINA" data-en="Entrepreneur & Founder of RAVINA">کارآفرین و بنیان‌گذار RAVINA</p>
-      <p class="intro" data-fa="به وب‌سایت رسمی من خوش آمدید. در اینجا می‌توانید با مسیر حرفه‌ای، فعالیت‌ها و پروژه‌های من بیشتر آشنا شوید." data-en="Welcome to my official website. Explore my professional journey, activities and projects.">به وب‌سایت رسمی من خوش آمدید. در اینجا می‌توانید با مسیر حرفه‌ای، فعالیت‌ها و پروژه‌های من بیشتر آشنا شوید.</p>
-      <a class="button" href="#about" data-fa="بیشتر درباره من" data-en="Discover More">بیشتر درباره من</a>
-    </div>
-    <div>
-      <img class="photo" src="profile.webp" alt="پرتره رسمی حسین رنجبر" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
-      <div class="photo-placeholder" style="display:none" aria-label="جایگاه عکس">HR</div>
-    </div>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="eyebrow" data-fa="وب‌سایت رسمی و شخصی" data-en="Official Personal Website">وب‌سایت رسمی و شخصی</div>
+  <h1 data-fa="حسین رنجبر" data-en="Hossein Ranjbar">حسین رنجبر</h1>
+  <h2 style="font-size:clamp(20px,3vw,27px);color:var(--accent)"
+  data-fa="طراحی وب‌سایت و خدمات دیجیتال" data-en="Web Design & Digital Services">طراحی وب‌سایت و خدمات دیجیتال</h2>
+  <p data-fa="ارائه خدمات طراحی وب‌سایت، ساخت فروشگاه اینترنتی و ترجمه متون برای افراد و کسب‌وکارها در ایران و سراسر جهان."
+  data-en="Website design, online store development and text translation services for individuals and businesses in Iran and worldwide.">
+  ارائه خدمات طراحی وب‌سایت، ساخت فروشگاه اینترنتی و ترجمه متون برای افراد و کسب‌وکارها در ایران و سراسر جهان.</p>
+  <a class="primary" href="#services" data-fa="مشاهده خدمات" data-en="Explore Services">مشاهده خدمات</a>
+  <a class="secondary" href="#contact" data-fa="ثبت درخواست" data-en="Request a Service">ثبت درخواست</a>
+ </div>
+</section>
+
+<section id="about">
+ <div class="container about">
+  <div class="section-title"><h2 data-fa="درباره من" data-en="About Me">درباره من</h2></div>
+  <p data-fa="من حسین رنجبر هستم. در زمینه خدمات دیجیتال، طراحی وب‌سایت و توسعه راهکارهای آنلاین فعالیت می‌کنم. هدف من ارائه خدمات کاربردی، طراحی حرفه‌ای و تجربه‌ای ساده و قابل اعتماد برای مشتریان است."
+  data-en="I am Hossein Ranjbar. I work in digital services, website design and online solutions. My goal is to deliver practical services, professional design and a simple, reliable experience for clients.">
+  من حسین رنجبر هستم. در زمینه خدمات دیجیتال، طراحی وب‌سایت و توسعه راهکارهای آنلاین فعالیت می‌کنم. هدف من ارائه خدمات کاربردی، طراحی حرفه‌ای و تجربه‌ای ساده و قابل اعتماد برای مشتریان است.</p>
+  <div class="tags">
+   <span class="tag" data-fa="طراحی وب" data-en="Web Design">طراحی وب</span>
+   <span class="tag" data-fa="فروشگاه اینترنتی" data-en="E-commerce">فروشگاه اینترنتی</span>
+   <span class="tag" data-fa="ترجمه متون" data-en="Text Translation">ترجمه متون</span>
+   <span class="tag" data-fa="خدمات آنلاین" data-en="Online Services">خدمات آنلاین</span>
   </div>
+ </div>
+</section>
 
-  <section id="about">
-    <div class="container">
-      <h2 class="section-title" data-fa="درباره من" data-en="About Me">درباره من</h2>
-      <p class="about" data-fa="من حسین رنجبر هستم؛ کارآفرین و بنیان‌گذار پروژه RAVINA. علاقه‌مند به فناوری، توسعه محصولات دیجیتال و ساخت تجربه‌های نوآورانه برای کاربران در سراسر جهان هستم. این صفحه به‌مرور با اطلاعات حرفه‌ای و دستاوردهای تأییدشده تکمیل خواهد شد." data-en="I am Hossein Ranjbar, entrepreneur and founder of RAVINA. I am interested in technology, digital product development and creating innovative experiences for people around the world. This page will grow with verified professional information and achievements.">من حسین رنجبر هستم؛ کارآفرین و بنیان‌گذار پروژه RAVINA. علاقه‌مند به فناوری، توسعه محصولات دیجیتال و ساخت تجربه‌های نوآورانه برای کاربران در سراسر جهان هستم. این صفحه به‌مرور با اطلاعات حرفه‌ای و دستاوردهای تأییدشده تکمیل خواهد شد.</p>
-    </div>
-  </section>
+<section id="services">
+ <div class="container">
+  <div class="section-title">
+   <h2 data-fa="خدمات من" data-en="My Services">خدمات من</h2>
+   <p data-fa="راهکارهایی برای حضور حرفه‌ای شما در دنیای دیجیتال"
+   data-en="Solutions for your professional digital presence">راهکارهایی برای حضور حرفه‌ای شما در دنیای دیجیتال</p>
+  </div>
+  <div class="grid">
+   <article class="card">
+    <div class="symbol">🌐</div>
+    <h3 data-fa="طراحی وب‌سایت" data-en="Website Design">طراحی وب‌سایت</h3>
+    <p data-fa="طراحی سایت شخصی، شرکتی و اختصاصی با ظاهر مدرن و سازگار با موبایل."
+    data-en="Modern, mobile-friendly personal, business and custom websites.">طراحی سایت شخصی، شرکتی و اختصاصی با ظاهر مدرن و سازگار با موبایل.</p>
+   </article>
+   <article class="card">
+    <div class="symbol">🛍️</div>
+    <h3 data-fa="فروشگاه اینترنتی" data-en="Online Stores">فروشگاه اینترنتی</h3>
+    <p data-fa="طراحی فروشگاه آنلاین برای معرفی محصولات و فروش اینترنتی."
+    data-en="Online stores for showcasing products and selling online.">طراحی فروشگاه آنلاین برای معرفی محصولات و فروش اینترنتی.</p>
+   </article>
+   <article class="card">
+    <div class="symbol">🌍</div>
+    <h3 data-fa="ترجمه متون" data-en="Text Translation">ترجمه متون</h3>
+    <p data-fa="ترجمه و ویرایش متون فارسی و انگلیسی با توجه به نوع محتوا و نیاز مشتری."
+    data-en="Persian and English text translation and editing based on content and client needs.">ترجمه و ویرایش متون فارسی و انگلیسی با توجه به نوع محتوا و نیاز مشتری.</p>
+   </article>
+  </div>
+ </div>
+</section>
 
-  <section id="projects">
-    <div class="container">
-      <h2 class="section-title" data-fa="پروژه‌ها" data-en="Projects">پروژه‌ها</h2>
-      <div class="cards">
-        <article class="card">
-          <h3>RAVINA</h3>
-          <p data-fa="پروژه‌ای در حوزه شبکه اجتماعی و ارتباطات دیجیتال." data-en="A project focused on social networking and digital connections.">پروژه‌ای در حوزه شبکه اجتماعی و ارتباطات دیجیتال.</p>
-        </article>
-        <article class="card">
-          <h3 data-fa="بازی منچ سه‌بعدی" data-en="3D Ludo Game">بازی منچ سه‌بعدی</h3>
-          <p data-fa="پروژه توسعه یک بازی رومیزی سه‌بعدی برای موبایل." data-en="A 3D board game project designed for mobile devices.">پروژه توسعه یک بازی رومیزی سه‌بعدی برای موبایل.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+<section id="portfolio">
+ <div class="container">
+  <div class="section-title">
+   <h2 data-fa="نمونه‌کارها" data-en="Portfolio">نمونه‌کارها</h2>
+   <p data-fa="نمونه پروژه‌های قابل ارائه به‌تدریج در این بخش قرار می‌گیرند."
+   data-en="Selected projects will be added here as they become available.">نمونه پروژه‌های قابل ارائه به‌تدریج در این بخش قرار می‌گیرند.</p>
+  </div>
+  <div class="card" style="text-align:center">
+   <div class="symbol">💼</div>
+   <h3 data-fa="به‌زودی" data-en="Coming Soon">به‌زودی</h3>
+   <p data-fa="این بخش پس از آماده شدن نمونه‌کارهای قابل انتشار تکمیل خواهد شد."
+   data-en="This section will be updated when publishable portfolio projects are ready.">این بخش پس از آماده شدن نمونه‌کارهای قابل انتشار تکمیل خواهد شد.</p>
+  </div>
+ </div>
+</section>
 
-  <section id="contact">
-    <div class="container contact">
-      <h2 class="section-title" data-fa="ارتباط با من" data-en="Contact Me">ارتباط با من</h2>
-      <p class="about" data-fa="برای ارتباط حرفه‌ای، پس از تکمیل اطلاعات تماس، راه‌های ارتباطی رسمی در این بخش قرار خواهند گرفت." data-en="Official contact details will be added here when available.">برای ارتباط حرفه‌ای، پس از تکمیل اطلاعات تماس، راه‌های ارتباطی رسمی در این بخش قرار خواهند گرفت.</p>
-    </div>
-  </section>
+<section id="contact">
+ <div class="container">
+  <div class="section-title">
+   <h2 data-fa="ثبت درخواست و تماس" data-en="Contact & Requests">ثبت درخواست و تماس</h2>
+   <p data-fa="درباره پروژه یا خدمت موردنیاز خود توضیح دهید."
+   data-en="Tell me about your project or the service you need.">درباره پروژه یا خدمت موردنیاز خود توضیح دهید.</p>
+  </div>
+  <div class="contact-wrap card">
+   <form id="orderForm">
+    <input id="name" required placeholder="نام شما" aria-label="نام شما">
+    <input id="email" type="email" required placeholder="ایمیل شما" aria-label="ایمیل شما">
+    <select id="service" required>
+     <option value="">انتخاب خدمت</option>
+     <option>طراحی وب‌سایت</option>
+     <option>فروشگاه اینترنتی</option>
+     <option>ترجمه متون</option>
+     <option>سایر درخواست‌ها</option>
+    </select>
+    <textarea id="message" required placeholder="توضیحات درخواست شما"></textarea>
+    <button class="primary" type="submit" data-fa="آماده‌سازی درخواست" data-en="Prepare Request">آماده‌سازی درخواست</button>
+    <p class="notice" id="formNotice">با زدن دکمه، متن درخواست برای ارسال از طریق ایمیل آماده می‌شود. هنوز سرویس دریافت آنلاین سفارش متصل نشده است.</p>
+   </form>
+  </div>
+ </div>
+</section>
 </main>
 
 <footer>
-  © <span id="year"></span> Hossein Ranjbar. All rights reserved.
+ <div class="container">
+  <div>© <span id="year"></span> Hossein Ranjbar</div>
+  <div data-fa="تمام حقوق محفوظ است." data-en="All rights reserved.">تمام حقوق محفوظ است.</div>
+ </div>
 </footer>
 
 <script>
-  document.getElementById("year").textContent=new Date().getFullYear();
-  let current="fa";
-  document.getElementById("lang").addEventListener("click",()=>{
-    current=current==="fa"?"en":"fa";
-    document.documentElement.lang=current;
-    document.documentElement.dir=current==="fa"?"rtl":"ltr";
-    document.querySelectorAll("[data-fa]").forEach(el=>{
-      el.innerHTML=el.dataset[current];
-    });
-    document.getElementById("lang").textContent=current==="fa"?"English":"فارسی";
-  });
+let language="fa";
+const body=document.body;
+document.getElementById("year").textContent=new Date().getFullYear();
+
+document.getElementById("theme").addEventListener("click",()=>{
+ body.classList.toggle("dark");
+ document.getElementById("theme").textContent=body.classList.contains("dark")?"☀":"☾";
+});
+
+document.getElementById("lang").addEventListener("click",()=>{
+ language=language==="fa"?"en":"fa";
+ document.documentElement.lang=language;
+ document.documentElement.dir=language==="fa"?"rtl":"ltr";
+ document.getElementById("lang").textContent=language==="fa"?"EN":"فا";
+ document.querySelectorAll("[data-fa]").forEach(el=>{
+  el.textContent=el.getAttribute("data-"+language);
+ });
+ document.querySelectorAll("#orderForm input,#orderForm textarea").forEach(el=>{
+  const placeholders={
+   name:{fa:"نام شما",en:"Your name"},
+   email:{fa:"ایمیل شما",en:"Your email"},
+   message:{fa:"توضیحات درخواست شما",en:"Describe your request"}
+  };
+  if(placeholders[el.id])el.placeholder=placeholders[el.id][language];
+ });
+ document.querySelectorAll("#service option").forEach((el,i)=>{
+  const fa=["انتخاب خدمت","طراحی وب‌سایت","فروشگاه اینترنتی","ترجمه متون","سایر درخواست‌ها"];
+  const en=["Choose a service","Website Design","Online Store","Text Translation","Other Requests"];
+  el.textContent=(language==="fa"?fa:en)[i];
+ });
+ document.getElementById("formNotice").textContent=language==="fa"?
+ "متن درخواست برای ارسال از طریق ایمیل آماده می‌شود. هنوز سرویس دریافت آنلاین سفارش متصل نشده است.":
+ "Your request will be prepared in your email app. An online order service is not connected yet.";
+});
+
+document.getElementById("orderForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const subject=encodeURIComponent("Service request - "+document.getElementById("service").value);
+ const content=encodeURIComponent(
+ "Name: "+document.getElementById("name").value+
+ "\nEmail: "+document.getElementById("email").value+
+ "\nService: "+document.getElementById("service").value+
+ "\nDetails: "+document.getElementById("message").value
+ );
+ document.getElementById("formNotice").textContent=
+ language==="fa"?"درخواست آماده شد؛ برای ارسال ایمیل باید نشانی رسمی دریافت‌کننده را بعداً تنظیم کنیم.":
+ "Request prepared. The recipient email address must be configured before sending.";
+});
 </script>
 </body>
 </html>
